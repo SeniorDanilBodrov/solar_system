@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1776789527 source:c:\users\user\desktop\Имитация солнечной системы\main.cpp
+	<windows.h>
+	<cmath>
+	<memory>
+	<string>
+	<vector>
+
